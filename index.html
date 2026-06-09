@@ -1,0 +1,512 @@
+<!doctype html>
+<html lang="en" data-bs-theme="light">
+
+<head>
+    <title>Electromaker.io - Unleash Your Creativity with DIY Electronics &amp; Maker Projects</title>
+    <!-- Required meta tags -->
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <link rel="shortcut icon" href="https://www.electromaker.io/favicon.ico" type="image/x-icon">
+    <!-- Bootstrap CSS v5.3.8 -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous" />
+    <!-- Bootstrap Icons -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css" />
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+        integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <!-- OWN CSS -->
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="responsive.css">
+</head>
+
+<body>
+
+    <!-- START: Top Notification Strip -->
+    <!-- container-fluid: Makes this section take up 100% of the screen width -->
+    <div class="container-fluid top-nav-strip">
+        <!-- row: Creates a grid row. h-100: Sets height to 100% -->
+        <div class=" row h-100">
+            <!-- col-12: Takes up full width on all screens. text-center: Centers the text -->
+            <div class="col-12 text-center align-self-center ">
+                <a href="/" class="text-decoration-none first-a">
+                    We typically ship your component the same day*
+                </a>
+            </div>
+        </div>
+    </div>
+
+
+    <!-- START: Main Header & Navbars -->
+    <!-- sticky-top: Keeps the header glued to the top of the screen as you scroll down -->
+    <header class="sticky-top" style="z-index: 1030;">
+
+        <!-- PRIMARY NAVBAR -->
+        <!-- navbar-expand-lg: Tells the navbar to collapse into a mobile menu on screens smaller than Large (lg) -->
+        <nav class="navbar navbar-expand-lg navbar-dark main-navbar py-2">
+            <!-- container: Centers the navbar content. px-lg-5: Adds horizontal padding on Large screens -->
+            <div class="container px-lg-5 px-3">
+                <a class="navbar-brand ms-lg-5" href="#">
+                    <img src="https://www.electromaker.io/images/base/electromaker-logo.svg" alt="ElectroMaker Logo"
+                        height="30">
+                </a>
+                <!-- d-flex: Flexbox for easy layout. gap-3: Adds a gap between items -->
+                <div class="d-flex align-items-center gap-3">
+                    <!-- d-lg-none: Hides this mobile cart icon on Large (lg) desktop screens -->
+                    <a href="#" class="text-white position-relative text-decoration-none d-lg-none mt-1">
+                        <img src="https://www.electromaker.io/images/base/navbar-cart.png" style="width: 1.688rem"
+                            alt="cart-log">
+                        <!-- position-absolute top-0 translate-middle: Positions the little cart number bubble perfectly over the icon -->
+                        <span class="position-absolute top-0 translate-middle badge rounded-pill"
+                            style="font-size: 0.65rem; background-color: #17be7b">
+                            0
+                            <span class="visually-hidden">items in cart</span>
+                        </span>
+                    </a>
+                    <!-- navbar-toggler: The 'hamburger' button that opens the mobile menu -->
+                    <button class="navbar-toggler" type="button" data-bs-toggle="offcanvas" data-bs-target="#mobileMenu"
+                        aria-controls="mobileMenu" aria-expanded="false" aria-label="Toggle navigation">
+                        <span class="navbar-toggler-icon"></span>
+                    </button>
+                </div>
+                <div class="collapse navbar-collapse" id="navbarContent">
+                    <ul class="navbar-nav mx-auto mb-2 mb-lg-0 align-items-center ">
+                        <li class="nav-item"><a class="nav-link text-white px-3 fw-normal" href="#">Shop</a></li>
+                        <li class="nav-item"><a class="nav-link text-white px-3 fw-normal" href="#">Platforms</a></li>
+                        <li class="nav-item"><a class="nav-link text-white px-3 fw-normal" href="#">Project Hub</a></li>
+                        <li class="nav-item"><a class="nav-link text-white px-3 fw-normal" href="#">Videos</a></li>
+                        <li class="nav-item"><a class="nav-link text-white px-3 fw-normal" href="#">Blog</a></li>
+                    </ul>
+
+                    <div class="d-flex flex-column flex-lg-row align-items-center mt-3 mt-lg-0 gap-3 gap-lg-4">
+                        <a href="#" class="text-white text-decoration-none fw-noraml">Login</a>
+                        <button class="btn-join">
+                            <a href="#" class="btn text-white">Join us</a></button>
+                        <a href="#"
+                            class="text-white position-relative text-decoration-none mt-2 mt-lg-0 d-none d-lg-block">
+                            <img src="https://www.electromaker.io/images/base/navbar-cart.png" style="width: 1.688rem"
+                                alt="cart-log">
+                            <span class="position-absolute top-0 translate-middle badge rounded-pill"
+                                style="font-size: 0.65rem; background-color: #17be7b">
+                                0
+                                <span class="visually-hidden">items in cart</span>
+                            </span>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </nav>
+        <!-- SECONDARY NAVBAR -->
+        <nav class="navbar navbar-expand-sm secondary-navbar">
+            <!-- d-flex flex-column flex-lg-row: Stacks items vertically on mobile, but side-by-side on Large screens -->
+            <div class="container d-flex flex-column flex-lg-row align-items-center justify-content-between">
+
+                <!-- d-none d-lg-flex: Hides these secondary links entirely on mobile, shows them on Large screens -->
+                <ul
+                    class="navbar-nav d-none d-lg-flex flex-row flex-wrap justify-content-center gap-3 gap-lg-4 mb-3 mb-lg-0 ms-lg-5">
+                    <li class="nav-item"><a class="nav-link fw-normal" href="#">Categories</a></li>
+                    <li class="nav-item"><a class="nav-link fw-normal" href="#">Brands</a></li>
+                    <li class="nav-item"><a class="nav-link fw-normal" href="#">FAQs</a></li>
+                    <li class="nav-item"><a class="nav-link fw-normal" href="#">Help & Support</a></li>
+                </ul>
+                <div class="search-container position-relative w-100 responsive-search-bar">
+                    <input type="text" class="form-control rounded-pill pe-5 py-2 search-input"
+                        placeholder="Search for a product or part number">
+                    <button
+                        class="btn btn-link position-absolute end-0 top-0 text-dark text-decoration-none h-100 px-3 border-0"
+                        type="button">
+                        <i class="bi bi-search"></i>
+                    </button>
+                </div>
+            </div>
+        </nav>
+
+        <!-- MOBILE OFFCANVAS MENU -->
+        <!-- offcanvas: A sidebar component that slides in from the right edge (offcanvas-end) -->
+        <div class="offcanvas offcanvas-end" tabindex="-1" id="mobileMenu" aria-labelledby="mobileMenuLabel"
+            style="width: 320px;">
+
+            <div class="offcanvas-body px-4 pt-2">
+
+                <!-- Join Us & Login -->
+                <div class="d-flex gap-2 mb-4">
+                    <button class="btn btn-outline-green w-50 py-2 fw-bold">Join Us</button>
+                    <button class="btn btn-outline-green w-50 py-2 fw-bold">Login</button>
+                </div>
+
+                <!-- Links -->
+                <ul class="list-unstyled mobile-menu-links mb-0">
+                    <li class="border-bottom py-3 d-flex justify-content-between align-items-center">
+                        <a href="#" class="text-dark text-decoration-none fw-bold fs-6 w-100">Shop</a>
+                        <i class="bi bi-plus fs-4 text-dark fw-bold"></i>
+                    </li>
+                    <li class="border-bottom py-3 d-flex justify-content-between align-items-center">
+                        <a href="#" class="text-dark text-decoration-none fw-bold fs-6 w-100">Project Hub</a>
+                        <i class="bi bi-plus fs-4 text-dark fw-bold"></i>
+                    </li>
+                    <li class="border-bottom py-3 d-flex justify-content-between align-items-center">
+                        <a href="#" class="text-dark text-decoration-none fw-bold fs-6 w-100">Video</a>
+                        <i class="bi bi-plus fs-4 text-dark fw-bold"></i>
+                    </li>
+                    <li class="border-bottom py-3 d-flex justify-content-between align-items-center">
+                        <a href="#" class="text-dark text-decoration-none fw-bold fs-6 w-100">Blog</a>
+                    </li>
+                    <li class="border-bottom py-3 d-flex justify-content-between align-items-center">
+                        <a href="#" class="text-secondary text-decoration-none w-100">Featured Platforms</a>
+                        <i class="bi bi-chevron-right text-green"></i>
+                    </li>
+                    <li class="border-bottom py-3 d-flex justify-content-between align-items-center">
+                        <a href="#" class="text-secondary text-decoration-none w-100">Contests</a>
+                        <i class="bi bi-chevron-right text-green"></i>
+                    </li>
+                    <li class="py-3 d-flex justify-content-between align-items-center">
+                        <a href="#" class="text-secondary text-decoration-none w-100">Contact</a>
+                        <i class="bi bi-chevron-right text-green"></i>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <!-- START: Brands Section -->
+        <!-- container: Centers the content on the screen. mt-4 mb-5: Margin-top and margin-bottom spacing -->
+        <section class="container mt-4 mb-5">
+            <!-- flex-nowrap: Forces all logos onto a single line (no wrapping to a second line). overflow-auto: Allows user to scroll sideways if logos don't fit -->
+            <div class="d-flex justify-content-start justify-content-md-between flex-nowrap flex-md-wrap align-items-center brand-logos pb-3 gap-3 overflow-auto"
+                style="scrollbar-width: none;">
+                <img src="images/Edited/ar.jpg" alt="Arduino" class="brand-logo object-fit-contain" height="35">
+                <img src="images/Edited/ada.jpg" alt="Adafruit" class="brand-logo object-fit-contain" height="35">
+                <img src="images/Edited/m5.jpg" alt="M5Stack" class="brand-logo object-fit-contain" height="35">
+                <img src="images/Edited/seed.jpg" alt="Seeed Studio" class="brand-logo object-fit-contain" height="35">
+                <img src="images/Edited/ras.jpg" alt="Raspberry Pi" class="brand-logo object-fit-contain" height="35">
+                <img src="images/Edited/pirmon.jpg" alt="Pimoroni" class="brand-logo object-fit-contain" height="35">
+                <img src="images/Edited/difo.jpg" alt="DFRobot" class="brand-logo object-fit-contain" height="35">
+                <img src="images/Edited/spark.jpg" alt="Sparkfun" class="brand-logo object-fit-contain" height="35">
+            </div>
+            <hr class="mt-0" style="border-color:#000000;">
+        </section>
+
+        <!-- START: Hero Section -->
+        <!-- py-3: Padding top and bottom 3. justify-content-center: Centers the hero box horizontally -->
+        <section class="container hero-section my-5 py-3 d-flex justify-content-center">
+            <div style="width: 100%; max-width: 1130px;">
+                <!-- Desktop Title -->
+                <!-- fw-light: Font weight light. d-none d-md-block: Hidden by default, shown as a block on Medium (md) screens and up -->
+                <h1 class="fw-light mb-0 text-start d-none d-md-block"
+                    style="color: #1a3c61; font-size: 3.5rem; letter-spacing: -0.5px; line-height: 1.1;">
+                    Much more than a component shop we're a<br>
+                    <span class="fw-bold">Maker Community</span>
+                </h1>
+                <!-- Mobile Title -->
+                <h1 class="fw-light mb-0 text-start d-md-none"
+                    style="color: #1a3c61; font-size: clamp(2.2rem, 5vw, 3.5rem); letter-spacing: -0.5px; line-height: 1.1;">
+                    Much more than a component<br>
+                    shop we're a <span class="fw-bold">Maker Community</span>
+                </h1>
+            </div>
+        </section>
+
+        <!-- START: Featured Products Slider -->
+        <!-- position-relative: Allows absolute positioned elements (like the Prev/Next buttons) to anchor themselves to this specific box -->
+        <section class="container mb-5 product-carousel-section position-relative px-4">
+
+            <!-- rounded-circle: Makes the button perfectly round. top-50 translate-middle-y: Centers the button vertically in the middle of the box -->
+            <button
+                class="btn rounded-circle position-absolute start-0 top-50 translate-middle-y z-3 shadow-none border-0 bg-transparent fs-2 text-secondary"
+                id="carouselPrevBtn" style="width:40px; height:40px; margin-left: 10px;">
+                <i class="bi bi-chevron-left"></i>
+            </button>
+            <div class="product-slider overflow-hidden" id="productSlider">
+                <div class="d-flex product-track gap-3" style="transition: transform 0.3s ease;">
+
+                    <div class="text-center px-2" style="flex: 0 0 auto; width: 160px;">
+                        <img src="images/system-on-modules.png" class="img-fluid mb-3" alt="Advanced Motherboard"
+                            style="height: 160px; object-fit: contain;">
+                        <p class="text-secondary small fw-bold mb-0" style="font-size: 0.95rem;">Advanced Motherboard
+                        </p>
+                    </div>
+
+                    <div class="text-center px-2" style="flex: 0 0 auto; width: 160px;">
+                        <img src="images/DFR0992-EN_SPL_t.jpg" class="img-fluid mb-3" alt="Display Modules"
+                            style="height: 160px; object-fit: contain;">
+                        <p class="text-secondary small fw-bold mb-0" style="font-size: 0.95rem;">Display Modules</p>
+                    </div>
+
+                    <div class="text-center px-2" style="flex: 0 0 auto; width: 160px;">
+                        <img src="images/MM8108-EKH19-01_SPL.JPG" class="img-fluid mb-3" alt="Wireless items"
+                            style="height: 160px; object-fit: contain;">
+                        <p class="text-secondary small fw-bold mb-0" style="font-size: 0.95rem;">Wireless items</p>
+                    </div>
+
+                    <div class="text-center px-2" style="flex: 0 0 auto; width: 160px;">
+                        <img src="images/rasperi pi.png" class="img-fluid mb-3" alt="Raspberry Modules"
+                            style="height: 160px; object-fit: contain;">
+                        <p class="text-secondary small fw-bold mb-0" style="font-size: 0.95rem;">Raspberry Modules</p>
+                    </div>
+
+                    <div class="text-center px-2" style="flex: 0 0 auto; width: 160px;">
+                        <img src="images/adafruit-accessories.png" class="img-fluid mb-3" alt="Knobs Controller"
+                            style="height: 160px; object-fit: contain;">
+                        <p class="text-secondary small fw-bold mb-0" style="font-size: 0.95rem;">Knobs Controller</p>
+                    </div>
+
+                    <div class="text-center px-2" style="flex: 0 0 auto; width: 160px;">
+                        <img src="images/sparkfun-accessories.png" class="img-fluid mb-3" alt="Light Emiting Diode"
+                            style="height: 160px; object-fit: contain;">
+                        <p class="text-secondary small fw-bold mb-0" style="font-size: 0.95rem;">Light Emiting Diode</p>
+                    </div>
+
+                </div>
+            </div>
+
+        </section>
+
+        <!-- START: Info Blocks -->
+        <!-- px-4: Padding left and right 4 -->
+        <section class="container mb-5 px-4">
+            <!-- row: Starts a grid layout. g-4: Adds a gap between the columns -->
+            <div class="row g-4">
+                <!-- col-12 col-md-4: Takes full width on mobile, but only 4 out of 12 columns (1/3 width) on Medium screens -->
+                <div class="col-12 col-md-4">
+                    <a href="#">
+                        <!-- img-fluid: Ensures the image scales down correctly. rounded-4: Rounds the corners. shadow-sm: Adds a small shadow -->
+                        <img src="images/info-block-em-show.jpg" class="img-fluid rounded-4 shadow-sm w-100"
+                            alt="Electromaker Show">
+                    </a>
+                </div>
+                <div class="col-12 col-md-4">
+                    <a href="#">
+                        <img src="images/info-block-product-reviews.jpg" class="img-fluid rounded-4 shadow-sm w-100"
+                            alt="Product Reviews">
+                    </a>
+                </div>
+                <div class="col-12 col-md-4">
+                    <a href="#">
+                        <img src="images/info-block-we-are-makers.jpg" class="img-fluid rounded-4 shadow-sm w-100"
+                            alt="We Are Makers">
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <!-- START: New & Trending Products (Second Slider) -->
+        <section class="container mb-5 mt-5 px-4 position-relative">
+            <h3 class="fw-normal mb-4 ms-2" style="color: #44494c;">New & Trending</h3>
+            <button
+                class="btn position-absolute start-0 top-50 translate-middle-y z-3 bg-transparent border-0 text-secondary p-0"
+                id="carouselPrevBtn" style="margin-left: -5px; margin-top: 20px;">
+                <i class="bi bi-chevron-left" style="font-size: 2.5rem;"></i>
+            </button>
+            <div class="product-slider overflow-hidden px-2 py-1" id="productSlider">
+                <div class="d-flex product-track gap-3" style="transition: transform 0.3s ease;">
+                    <!-- Product Card 1 -->
+                    <div class="card product-card border-0 bg-white rounded-3 shadow-sm p-3 text-start d-flex flex-column"
+                        style="min-width: 240px; width: 240px;">
+                        <p class="small mb-2" style="color: #5c7b99; font-size: 0.75rem;">Gateways</p>
+                        <h6 class="card-title fw-normal mb-3"
+                            style="color: #44494c; font-size: 0.95rem; line-height: 1.4;">This Is A Powerful,
+                            User-friendly Lorawan Indoor Gateway (915 Mhz /...</h6>
+                        <p class="fw-bold mb-auto" style="color: #0f3156; font-size: 0.95rem;">$86.25</p>
+                        <div class="text-center mt-2 mb-0">
+                            <img src="images/adafruit-accessories.png" class="img-fluid" alt="Lorawan Gateway"
+                                style="height: 170px; width: 100%; object-fit: contain;">
+                        </div>
+                    </div>
+                    <!-- Product Card 2 -->
+                    <div class="card product-card border-0 bg-white rounded-3 shadow-sm p-3 text-start d-flex flex-column"
+                        style="min-width: 240px; width: 240px;">
+                        <p class="small mb-2" style="color: #5c7b99; font-size: 0.75rem;">WiFi Development Tools -
+                            802.11</p>
+                        <h6 class="card-title fw-normal mb-3"
+                            style="color: #44494c; font-size: 0.95rem; line-height: 1.4;">Wi-fi Halow Eval Kit -
+                            802.11ah Usb-a Dongle W/ Mm8108, W/ Wi-fi...</h6>
+                        <p class="fw-bold mb-auto" style="color: #0f3156; font-size: 0.95rem;">$199.00</p>
+                        <div class="text-center mt-2 mb-0">
+                            <img src="images/DFR0992-EN_SPL_t.jpg" class="img-fluid" alt="Wi-fi Halow Eval Kit"
+                                style="height: 170px; width: 100%; object-fit: contain;">
+                        </div>
+                    </div>
+                    <!-- Product Card 3 -->
+                    <div class="card product-card border-0 bg-white rounded-3 shadow-sm p-3 text-start d-flex flex-column"
+                        style="min-width: 240px; width: 240px;">
+                        <p class="small mb-2" style="color: #5c7b99; font-size: 0.75rem;">Electronic Paper Displays -
+                            ePaper</p>
+                        <h6 class="card-title fw-normal mb-3"
+                            style="color: #44494c; font-size: 0.95rem; line-height: 1.4;">Colour E Ink / Epaper 7.3in
+                            Displays For Use With Raspberry Pi...</h6>
+                        <p class="fw-bold mb-auto" style="color: #0f3156; font-size: 0.95rem;">$88.11</p>
+                        <div class="text-center mt-2 mb-0">
+                            <img src="images/rasperi pi.png" class="img-fluid" alt="Colour E Ink"
+                                style="height: 170px; width: 100%; object-fit: contain;">
+                        </div>
+                    </div>
+                    <!-- Product Card 4 -->
+                    <div class="card product-card border-0 bg-white rounded-3 shadow-sm p-3 text-start d-flex flex-column"
+                        style="min-width: 240px; width: 240px;">
+                        <p class="small mb-2" style="color: #5c7b99; font-size: 0.75rem;">Educational Kits</p>
+                        <h6 class="card-title fw-normal mb-3"
+                            style="color: #44494c; font-size: 0.95rem; line-height: 1.4;">Unihiker K10 Is An Ai Learning
+                            Device Designed For...</h6>
+                        <p class="fw-bold mb-auto" style="color: #0f3156; font-size: 0.95rem;">$29.88</p>
+                        <div class="text-center mt-2 mb-0">
+                            <img src="images/dfrobot-accessories.png" class="img-fluid" alt="Unihiker K10"
+                                style="height: 170px; width: 100%; object-fit: contain;">
+                        </div>
+                    </div>
+                    <!-- Product Card 5 -->
+                    <div class="card product-card border-0 bg-white rounded-3 shadow-sm p-3 text-start d-flex flex-column"
+                        style="min-width: 240px; width: 240px;">
+                        <p class="small mb-2" style="color: #5c7b99; font-size: 0.75rem;">Multiprotocol Modules</p>
+                        <h6 class="card-title fw-normal mb-3"
+                            style="color: #44494c; font-size: 0.95rem; line-height: 1.4;">Sensecap Card Tracker T1000-e
+                            For Meshtastic</h6>
+                        <p class="fw-bold mb-auto" style="color: #0f3156; font-size: 0.95rem;">$39.90</p>
+                        <div class="text-center mt-2 mb-0">
+                            <img src="images/system-on-modules.png" class="img-fluid" alt="Sensecap Card Tracker"
+                                style="height: 170px; width: 100%; object-fit: contain;">
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <button
+                class="btn position-absolute end-0 top-50 translate-middle-y z-3 bg-transparent border-0 text-secondary p-0"
+                id="carouselNextBtn" style="margin-right: -5px; margin-top: 20px;">
+                <i class="bi bi-chevron-right" style="font-size: 2.5rem;"></i>
+            </button>
+        </section>
+        <!-- START: "We Are Makers" Section -->
+        <section class="container mt-5 pt-4 mb-0" style="padding-bottom: 0; max-width: 800px;">
+            <div class="row align-items-end">
+                <div
+                    class="col-12 col-md-5 mb-4 pb-lg-3 d-flex flex-column justify-content-center align-items-center align-items-md-start px-lg-4 order-2 order-md-1 text-center text-md-start">
+                    <p class="mb-1" style="color: #1a3c61; font-weight: 500; font-size: 0.9rem;">Join us</p>
+                    <h2 class="fw-bold mb-3" style="color: #0f3156; letter-spacing: -1px; font-size: 2.2rem;">We are
+                        makers</h2>
+                    <a href="#" class="btn rounded-pill px-3 py-1 bg-transparent"
+                        style="color: #0f3156; border: 1px solid #0f3156; font-weight: 500; font-size: 0.85rem;">Join
+                        our community</a>
+                </div>
+                <div class="col-12 col-md-7 text-center text-md-end position-relative order-1 order-md-2"
+                    style="margin-bottom: -1px;">
+                    <img src="images/makers.png" alt="Makers Community" class="img-fluid pe-lg-3"
+                        style="max-height: 250px; width: auto; object-fit: contain;">
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- START: Footer -->
+    <footer class="footer-section pt-5">
+        <div class="container px-lg-5">
+            <!-- gx-4 gy-4: Adds grid gap spacing on both the X (horizontal) and Y (vertical) axis -->
+            <div class="row gx-4 gy-4">
+                <!-- Column 1 -->
+                <!-- col-12 col-md-4 col-lg-2: Full width on mobile, 1/3 width on tablets, 1/6 width on large desktops -->
+                <div class="col-12 col-md-4 col-lg-2">
+                    <h6 class="footer-heading">Electromaker</h6>
+                    <ul class="list-unstyled footer-links">
+                        <li><a href="#">Our Mission</a></li>
+                        <li><a href="#">Blog</a></li>
+                        <li><a href="#">Platforms</a></li>
+                        <li><a href="#">Project Hub</a></li>
+                        <li><a href="#">Video</a></li>
+                        <li><a href="#">Contests</a></li>
+                    </ul>
+                </div>
+                <!-- Column 2 -->
+                <div class="col-12 col-md-4 col-lg-2">
+                    <h6 class="footer-heading">Shop</h6>
+                    <ul class="list-unstyled footer-links">
+                        <li><a href="#">Login</a></li>
+                        <li><a href="#">Sign up</a></li>
+                        <li><a href="#">All Categories</a></li>
+                        <li><a href="#">All Brands</a></li>
+                        <li><a href="#">FAQs</a></li>
+                        <li><a href="#">Shipping</a></li>
+                    </ul>
+                </div>
+                <!-- Column 3 -->
+                <div class="col-12 col-md-4 col-lg-2">
+                    <h6 class="footer-heading">Trending Brands</h6>
+                    <ul class="list-unstyled footer-links">
+                        <li><a href="#">All</a></li>
+                        <li><a href="#">Adafruit</a></li>
+                        <li><a href="#">M5Stack</a></li>
+                        <li><a href="#">SparkFun Electronics</a></li>
+                        <li><a href="#">Seeed Studio</a></li>
+                        <li><a href="#">DFRobot</a></li>
+                        <li><a href="#">Raspberry Pi</a></li>
+                        <li><a href="#">STMicroelectronics</a></li>
+                        <li><a href="#">Mikroe</a></li>
+                        <li><a href="#">Pimoroni</a></li>
+                        <li><a href="#">Arduino</a></li>
+                    </ul>
+                </div>
+                <!-- Column 4 -->
+                <div class="col-12 col-md-4 col-lg-2">
+                    <h6 class="footer-heading">Popular Categories</h6>
+                    <ul class="list-unstyled footer-links">
+                        <li><a href="#">All</a></li>
+                        <li><a href="#">Adafruit Accessories</a></li>
+                        <li><a href="#">Sparkfun Accessories</a></li>
+                        <li><a href="#">Raspberry Pi Accessories</a></li>
+                        <li><a href="#">DFRobot Accessories</a></li>
+                        <li><a href="#">Single Board Computers</a></li>
+                        <li><a href="#">Embedded Box Computers</a></li>
+                        <li><a href="#">Development Boards & Kits - ARM</a></li>
+                        <li><a href="#">Development Boards & Kits - AVR</a></li>
+                        <li><a href="#">Development Boards & Kits - Misc</a></li>
+                        <li><a href="#">Display Development Tools</a></li>
+                    </ul>
+                </div>
+                <!-- Column 5 -->
+                <div class="col-12 col-md-4 col-lg-2 mb-4 mb-lg-0">
+                    <h6 class="footer-heading">Legal information</h6>
+                    <ul class="list-unstyled footer-links">
+                        <li><a href="#">Privacy Policy</a></li>
+                        <li><a href="#">Cookie Policy</a></li>
+                    </ul>
+                </div>
+                <!-- Column 6 -->
+                <div class="col-12 col-md-4 col-lg-2">
+                    <h6 class="footer-heading">Get in touch</h6>
+                    <ul class="list-unstyled footer-links mb-3">
+                        <li><a href="#">Contact Form</a></li>
+                        <li><a href="#">Discord</a></li>
+                        <li><a href="#">Join Our Community</a></li>
+                        <li><a href="#">Newsletter</a></li>
+                    </ul>
+                    <div class="social-icons d-flex flex-wrap gap-2 mt-2 responsive-social-icons">
+                        <a href="#" class="social-icon"><i class="bi bi-twitter-x"></i></a>
+                        <a href="#" class="social-icon"><i class="bi bi-facebook"></i></a>
+                        <a href="#" class="social-icon"><i class="bi bi-youtube"></i></a>
+                        <a href="#" class="social-icon"><i class="bi bi-tiktok"></i></a>
+                        <a href="#" class="social-icon"><i class="bi bi-instagram"></i></a>
+                        <a href="#" class="social-icon"><i class="bi bi-linkedin"></i></a>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Trustpilot Rating Bar -->
+        <div class="container-fluid mt-5 border-top rating-bar">
+            <div class="d-flex justify-content-center align-items-center py-3">
+                <a href="#" class="text-dark text-decoration-none d-flex align-items-center gap-2">
+                    <span class="fw-normal" style="font-size: 1.2rem; border-bottom: 1px solid #000;">Great</span>
+                    <img src="images/rating star.svg" alt="4.5 stars" height="20">
+                    <span class="ms-1 d-flex align-items-center" style="font-weight: 500; font-size: 0.9rem;">
+                        <img src="images/single star.jpg" alt="Trustpilot Star" height="16" class="me-1">
+                        Trustpilot
+                    </span>
+                </a>
+            </div>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="script.js"></script>
+</body>
+
+</html>

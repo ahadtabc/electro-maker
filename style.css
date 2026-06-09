@@ -1,0 +1,245 @@
+/*
+==================================================================================
+   Custom Stylesheet
+==================================================================================
+*/
+
+/* 1. CUSTOM FONTS */
+@font-face {
+    font-display: swap;
+    font-family: gibson-regular;
+    src: local("gibson-regular"), url("fonts/gibson-regular-webfont.woff") format("woff");
+}
+
+/* 2. CSS VARIABLES */
+:root {
+    --primary-color: #17be7b;
+    --primary-hover: #139e65;
+    --secondary-color: #0f3156;
+    --white-color: #fff;
+    --bg-color: #f5f5f5;
+    --text-color: #44494c;
+    --text-color-dark: #0e3156;
+    --primary-font: gibson-regular, sans-serif;
+}
+
+/* 3. GLOBAL RESETS */
+*,
+*:after,
+*:before {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+:active,
+:hover,
+:focus {
+    outline: 0 !important;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    background-color: var(--bg-color);
+    color: var(--text-color);
+    font-family: var(--primary-font);
+    font-size: 14px;
+    line-height: 1.6;
+}
+
+/*
+==================================================================================
+   Component Styles
+==================================================================================
+*/
+
+.brand-logos::-webkit-scrollbar {
+    display: none;
+}
+
+.h-100 {
+    height: 100% !important;
+}
+
+.hover-white {
+    transition: color 0.2s ease;
+}
+
+.hover-white:hover {
+    color: var(--white-color) !important;
+}
+
+/* NAVBAR STYLES */
+.top-nav-strip {
+    background-color: var(--primary-color);
+    height: 35px;
+}
+
+.top-nav-strip a {
+    color: var(--secondary-color);
+}
+
+.main-navbar {
+    background-color: var(--secondary-color);
+    height: 65px;
+    z-index: 1050;
+    width: 100%;
+}
+
+.secondary-navbar {
+    background-color: var(--bg-color);
+    width: 100%;
+    z-index: 1040;
+}
+
+
+
+.nav-link {
+    font-weight: 600;
+    font-size: 0.95rem;
+}
+
+.nav-link:hover {
+    color: #d1d5db !important;
+}
+
+
+
+.search-input {
+    border: 1px solid #121212;
+}
+
+.search-input:focus {
+    box-shadow: 0 0 0 0.25rem rgba(15, 49, 86, 0.25);
+    border-color: var(--secondary-color);
+}
+
+.cart-badge {
+    background-color: var(--primary-color) !important;
+    color: var(--white-color) !important;
+}
+
+#mobileMenu {
+    top: 100px !important;
+}
+
+.text-green {
+    color: var(--primary-color) !important;
+}
+
+/* BUTTON STYLES */
+.btn-join {
+    background-color: var(--primary-color);
+    border: none;
+    color: var(--white-color);
+    font-weight: 600;
+    transition: background-color 0.2s, border-color 0.2s;
+}
+
+.btn-join:hover {
+    background-color: var(--primary-hover);
+    border-color: var(--primary-hover);
+    color: var(--white-color);
+}
+
+.btn-outline-green {
+    color: var(--primary-color);
+    border-color: var(--primary-color);
+    background-color: transparent;
+}
+
+.btn-outline-green:hover {
+    background-color: var(--primary-color);
+    color: var(--white-color);
+}
+
+/* BRAND LOGOS */
+.brand-logo {
+    mix-blend-mode: multiply;
+    cursor: pointer;
+    transition: opacity 0.2s ease;
+}
+
+.brand-logo:hover {
+    opacity: 0.7;
+}
+
+/* PRODUCT CARD ANIMATIONS */
+.product-card {
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.product-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.1) !important;
+}
+
+/* FOOTER STYLES */
+.footer-section {
+    background-color: var(--bg-color);
+}
+
+.footer-heading {
+    font-size: 0.95rem;
+    font-weight: 700;
+    color: var(--text-color-dark);
+    margin-bottom: 1.2rem;
+}
+
+.footer-links li {
+    margin-bottom: 0.6rem;
+}
+
+.footer-links a {
+    color: var(--text-color);
+    font-size: 0.85rem;
+    text-decoration: none;
+    transition: color 0.2s ease;
+}
+
+.footer-links a:hover {
+    color: var(--primary-color);
+}
+
+.social-icons .social-icon {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 32px;
+    height: 32px;
+    background-color: var(--secondary-color);
+    color: var(--white-color);
+    border-radius: 50%;
+    text-decoration: none;
+    font-size: 0.9rem;
+    transition: background-color 0.2s ease, transform 0.2s ease;
+}
+
+.social-icons .social-icon:hover {
+    background-color: var(--primary-color);
+    transform: translateY(-3px);
+}
+
+
+
+/* Trustpilot Rating Bar */
+.rating-bar {
+    background-color: var(--white-color)
+}
+
+/*
+==================================================================================
+   Layout Constraints
+==================================================================================
+*/
+@media (min-width: 1200px) {
+
+    main .container,
+    footer .container,
+    .secondary-navbar .container {
+        max-width: 1200px;
+    }
+}

@@ -1,0 +1,14 @@
+/*
+==================================================================================
+   Responsive CSS (Media Queries)
+==================================================================================
+*/
+@media (min-width: 992px) {
+    .responsive-search-bar {
+        max-width: 400px !important;
+    }
+    
+    .responsive-social-icons {
+        max-width: 130px !important;
+    }
+}
